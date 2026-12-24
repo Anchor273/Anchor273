@@ -1,16 +1,25 @@
-## Hi there 👋
+# Greetings, I'm Anchor273 📝
 
-<!--
-**Anchor273/Anchor273** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer. Shipping things that work.
 
-Here are some ideas to get you started:
+> Database engineer | Python, Go & Rust. Tinkering with Linux. Big on sketching.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Swift, Python & Django, C++ & Python, Python & pandas, Ruby
+
+### Who am I
+
+- 🎯 Interested in APIs and CSS
+- 🔭 Currently building a bot for personal use
+- 🌱 Learning Japanese and Dutch
+
+### These days
+
+- 🧪 Exploring self-hosting
+- 🔨 Building a bot for personal use
+
+### Beyond code
+
+- Never far from film photography
+- Weekends are for side projects and long walks
+
+_Feel free to reach out if something here resonates._
